@@ -11,7 +11,8 @@ const pages = [
   { path: '/projects', priority: '0.8', changefreq: 'monthly' },
   { path: '/blog', priority: '0.7', changefreq: 'weekly' },
   { path: '/workbench', priority: '0.6', changefreq: 'monthly' },
-  { path: '/inspiration', priority: '0.5', changefreq: 'monthly' }
+  { path: '/inspiration', priority: '0.5', changefreq: 'monthly' },
+  { path: '/lull-privacy-policy', priority: '0.3', changefreq: 'yearly' }
 ];
 
 const today = new Date().toISOString().split('T')[0];
