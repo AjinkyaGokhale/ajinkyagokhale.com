@@ -1,7 +1,7 @@
 ---
-title: Scaling an IoT fleet to 10,000 devices on AWS
+title: 'Scaling an IoT fleet to 10,000 devices on AWS: lessons from production'
 date: '2026-05-12'
-excerpt: Notes from growing the Stromleser platform — what broke, what held, and the boring decisions that mattered most.
+excerpt: 'What broke and what held while scaling the Stromleser IoT platform to 10,000 devices on AWS: DynamoDB hot partitions, CloudWatch debugging and the boring decisions that mattered most.'
 cover: /img/blog/scaling-iot.svg
 category: 'Systems'
 tags: ['IoT', 'AWS', 'Systems']
@@ -16,7 +16,7 @@ took quietly become the architecture.
 
 ## The boring decisions mattered most
 
-The flashy parts — real-time dashboards, fancy alerting — were never the
+The flashy parts (real-time dashboards, fancy alerting) were never the
 bottleneck. What kept the fleet healthy was a handful of unglamorous choices:
 
 - **Idempotent ingestion.** Devices retry. Networks drop. Every message had to
@@ -29,8 +29,8 @@ bottleneck. What kept the fleet healthy was a handful of unglamorous choices:
 ## What broke
 
 DynamoDB hot partitions, mostly. A naive partition key meant a few thousand
-chatty devices landed on the same shard. The fix was unglamorous — a better key
-and a little jitter — but finding it took a week of staring at CloudWatch.
+chatty devices landed on the same shard. The fix was unglamorous, a better key
+and a little jitter, but finding it took a week of staring at CloudWatch.
 
 ## What I'd tell past me
 

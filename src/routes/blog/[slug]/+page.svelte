@@ -13,7 +13,7 @@
 </script>
 
 <Seo
-  title="{meta.title} — Ajinkya Gokhale"
+  title="{meta.title} | Ajinkya Gokhale"
   path="/blog/{data.slug}"
   description={meta.excerpt}
   image={meta.cover ?? '/img/avatar.png'}

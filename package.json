@@ -12,7 +12,8 @@
     "lint": "prettier --check . && eslint .",
     "format": "prettier --write .",
     "check:assets": "./scripts/check-asset-sizes.sh",
-    "compress:assets": "./scripts/compress-assets.sh"
+    "compress:assets": "./scripts/compress-assets.sh",
+    "sync:credly": "node scripts/sync-credly.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -36,9 +36,9 @@
 </script>
 
 <Seo
-  title="Blog — Ajinkya Gokhale"
+  title="Blog | Ajinkya Gokhale on AWS, IoT, Automation & AI Agents"
   path="/blog"
-  description="Notes on engineering, IoT and building things, by Ajinkya Gokhale."
+  description="Engineering notes by Ajinkya Gokhale on scaling IoT on AWS, n8n automation, AI agents, LLM workflows and hardware."
 />
 
 <PageHeader eyebrow="Writing" title={$t.blog.title} intro={$t.blog.intro} />

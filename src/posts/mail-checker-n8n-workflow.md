@@ -1,7 +1,7 @@
 ---
-title: 'Mail checker: an n8n workflow that texts me what matters'
+title: 'n8n Gmail AI summary workflow: LLM email alerts to Telegram'
 date: '2026-06-09'
-excerpt: 'Gmail → LLM → Telegram. Twenty minutes of n8n, one trigger, and I never stare at an inbox again.'
+excerpt: 'Gmail → LLM → Telegram. A 20-minute n8n automation that summarises the emails that matter with AI and texts them to my phone, so I never stare at an inbox again.'
 cover: '/img/blog/n8n/mail-checker.png'
 category: 'Automation'
 tags: ['n8n', 'Automation', 'Productivity']
@@ -11,7 +11,7 @@ published: true
 
 ![n8n mail checker workflow: Gmail trigger reads unread email, an OpenAI node summarises it, a Telegram node sends the result to your phone.](/img/blog/n8n/mail-checker.png)
 
-The inbox is a firehose. I don't want to read it — I want to know
+The inbox is a firehose. I don't want to read it. I want to know
 when something needs me. So I built a small n8n workflow that reads
 my Gmail on a schedule, asks a model to summarise only what matters,
 and pings me on Telegram. Total build time was about twenty minutes,
@@ -81,7 +81,7 @@ that, and it costs the model nothing.
 A Webhook *out* of the workflow, so the summary also lands in a
 Notion log. That gives me searchable history without changing how
 I consume the alerts day-to-day. And probably a second schedule
-at a different cadence for the weekend — once an hour is plenty
+at a different cadence for the weekend. Once an hour is plenty
 when I'm not at a desk.
 
 The whole thing is the kind of automation I forget I have. Twenty

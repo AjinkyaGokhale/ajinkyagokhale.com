@@ -18,7 +18,7 @@ export const people = [
     name: 'Naval Ravikant',
     handle: 'nav.al',
     avatar: 'https://unavatar.io/twitter/naval?fallback=false',
-    note: 'Leverage, wealth and clear thinking — long-term games with long-term people.'
+    note: 'Leverage, wealth and clear thinking: long-term games with long-term people.'
   },
   {
     name: 'Jeff Geerling',
@@ -42,7 +42,7 @@ export const people = [
     name: 'Ben Eater',
     handle: 'eater.net',
     avatar: 'https://unavatar.io/github/beneater?fallback=false',
-    note: 'Building computers on breadboards — patience as a teaching tool.'
+    note: 'Building computers on breadboards, with patience as a teaching tool.'
   }
 ];
 

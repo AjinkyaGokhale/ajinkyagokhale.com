@@ -1,0 +1,38 @@
+[
+  {
+    "name": "SAP Certified - Joule Studio Developer",
+    "issuer": "SAP",
+    "issued": "2026-11-30",
+    "expires": "2027-12-01",
+    "level": "Intermediate",
+    "image": "/img/badges/sap-certified-joule-studio-developer.png",
+    "url": "https://www.credly.com/badges/1c477093-fc88-4dcd-9dda-ee445f1b704b/public_url"
+  },
+  {
+    "name": "AWS Certified Solutions Architect – Associate",
+    "issuer": "Amazon Web Services Training and Certification",
+    "issued": "2026-06-29",
+    "expires": "2029-06-29",
+    "level": "Intermediate",
+    "image": "/img/badges/aws-certified-solutions-architect-associate.png",
+    "url": "https://www.credly.com/badges/e9b1bfd6-6c83-46c8-b862-d02e64467f3a/public_url"
+  },
+  {
+    "name": "AWS Certified AI Practitioner",
+    "issuer": "Amazon Web Services Training and Certification",
+    "issued": "2025-11-13",
+    "expires": "2028-11-13",
+    "level": "Foundational",
+    "image": "/img/badges/aws-certified-ai-practitioner.png",
+    "url": "https://www.credly.com/badges/e24f21d6-510b-4244-800c-17ed352d0c81/public_url"
+  },
+  {
+    "name": "AWS Educate Introduction to Generative AI - Training Badge",
+    "issuer": "Amazon Web Services Training and Certification",
+    "issued": "2025-08-11",
+    "expires": null,
+    "level": null,
+    "image": "/img/badges/aws-educate-introduction-to-generative-ai-training-.png",
+    "url": "https://www.credly.com/badges/59ed332a-beb4-4abf-b82d-8613853f8de4/public_url"
+  }
+]

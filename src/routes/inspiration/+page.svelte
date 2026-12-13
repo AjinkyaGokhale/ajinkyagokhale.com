@@ -21,9 +21,9 @@
 </script>
 
 <Seo
-  title="Inspiration — Ajinkya Gokhale"
+  title="Inspiration | Ajinkya Gokhale"
   path="/inspiration"
-  description="People, sites and reading that inspire Ajinkya Gokhale."
+  description="The engineers, writers, sites and books that inspire Ajinkya Gokhale, a cloud, platform and IoT engineer in Stuttgart."
 />
 
 <PageHeader eyebrow="Inspiration" title={$t.inspiration.title} intro={$t.inspiration.intro} />
