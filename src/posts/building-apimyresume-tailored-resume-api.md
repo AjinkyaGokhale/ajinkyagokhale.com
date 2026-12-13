@@ -1,7 +1,7 @@
 ---
 title: 'apimyresume: a self-hosted resume tailoring API for job-specific CVs'
 date: '2026-06-15'
-excerpt: 'How I built apimyresume.com — a self-hosted resume tailoring API that turns one profile-specific master resume into a job-specific PDF for every application. Wire it into n8n, an AI agent, or Zapier, and never hand-edit a CV again.'
+excerpt: 'How I built apimyresume.com, a self-hosted resume tailoring API that turns one profile-specific master resume into a job-specific PDF for every application. Wire it into n8n, an AI agent, or Zapier, and never hand-edit a CV again.'
 cover: '/img/blog/apimyresume/architecture.png'
 category: 'Automation'
 tags: ['Bun', 'Hono', 'Typst', 'API', 'Job Search', 'Docker', 'Self-hosted', 'SQLite', 'AI Agents', 'Resume Tailoring', 'ATS']
@@ -11,21 +11,21 @@ published: true
 
 ![apimyresume architecture: a single Docker image on port 3000 hosts a dashboard for editing profile-specific master resumes and a Bun + Hono REST API, backed by SQLite. The API receives a job description from an AI agent, an n8n workflow, or Zapier, uses an LLM to rewrite bullets and inject keywords from the job description, and returns a tailored PDF rendered via Typst.](/img/blog/apimyresume/architecture.png)
 
-I built a thing. It's called [apimyresume.com](https://apimyresume.com), and it's a self-hosted **resume tailoring API**: a small service that takes a master resume plus a job description and returns a job-specific PDF. The whole project is [open source on GitHub](https://github.com/AjinkyaGokhale/apimyresume), runs in a single Docker container, and is designed to be called by an AI agent — not a human.
+I built a thing. It's called [apimyresume.com](https://apimyresume.com), and it's a self-hosted **resume tailoring API**: a small service that takes a master resume plus a job description and returns a job-specific PDF. The whole project is [open source on GitHub](https://github.com/AjinkyaGokhale/apimyresume), runs in a single Docker container, and is designed to be called by an AI agent, not a human.
 
 This is what I built, why I built it, and how the moving parts fit together.
 
 ## Why a resume tailoring API
 
-Job hunting is a numbers game, but the numbers are stacked against you. You need volume — dozens of applications a month — but every applicant tracking system is reading the CV for *its* job's keywords. A backend role at a fintech wants PCI-DSS, transaction integrity, and a Go-flavoured CV. A platform role at a startup wants Kubernetes, observability, and developer-experience stories. Same career arc, different emphasis.
+Job hunting is a numbers game, but the numbers are stacked against you. You need volume (dozens of applications a month), but every applicant tracking system is reading the CV for *its* job's keywords. A backend role at a fintech wants PCI-DSS, transaction integrity, and a Go-flavoured CV. A platform role at a startup wants Kubernetes, observability, and developer-experience stories. Same career arc, different emphasis.
 
 You can hand-tailor every CV. You can subscribe to a SaaS resume builder. Or you can call an endpoint. I wanted the third option, on my own infrastructure, with my own data.
 
 ## The master-and-child model
 
-The whole API hangs on a **master-and-child** model. It is not a magic generator. The master resume is the source of truth, and humans — not the API — own it.
+The whole API hangs on a **master-and-child** model. It is not a magic generator. The master resume is the source of truth, and humans, not the API, own it.
 
-A master resume is tied to a single **profile**. I keep one for "Full-Stack Engineer", one for "Cloud / Platform Engineer", and so on. Each master is built by hand in the dashboard, with the projects, experience, and skills that profile really has. The API never invents a project, never adds a job, and never fabricates a skill. The boilerplate — same projects, same experience, same skills — is the floor.
+A master resume is tied to a single **profile**. I keep one for "Full-Stack Engineer", one for "Cloud / Platform Engineer", and so on. Each master is built by hand in the dashboard, with the projects, experience, and skills that profile really has. The API never invents a project, never adds a job, and never fabricates a skill. The boilerplate (same projects, same experience, same skills) is the floor.
 
 What the API *does* do, for every job, is generate a **child resume**:
 
@@ -37,13 +37,13 @@ That is the entire delta. Same projects. Same experience. Same skills. New bulle
 
 ## What the API actually does
 
-The dashboard is where the masters live. You open it, you create or edit a master for a given profile, and you save. That master is stored in SQLite as a structured document — the same shape that goes into the Typst template.
+The dashboard is where the masters live. You open it, you create or edit a master for a given profile, and you save. That master is stored in SQLite as a structured document, the same shape that goes into the Typst template.
 
 The API is the same shape, but the inputs come over HTTP:
 
 1. The agent (you, your n8n workflow, your LLM) reads a job description.
 2. It calls `POST /api/tailored-resumes` with the job description text.
-3. The API finds the right master — by default, the only one, or whichever profile the caller picks.
+3. The API finds the right master: by default, the only one, or whichever profile the caller picks.
 4. An LLM pass rewrites bullets and injects keywords from the JD. No new sections, no new projects, no invented experience.
 5. Typst compiles the child into a PDF, and the API returns the file.
 
@@ -55,7 +55,7 @@ You can call this with curl, with the n8n HTTP node, with a Python script, or by
 
 Most resume-as-PDF tools end up either shipping a headless Chromium (slow, large image, fragile layout) or shelling out to LaTeX (fast output, but the toolchain is hostile). Typst sits in the middle: it compiles in milliseconds, the templates are version-controlled markup, and the binary is small.
 
-The layout is the real win. I can write a template that says *lead with the first project, suppress the second, bold these specific skills, and only render the "Key Technologies" sidebar if the job description mentions "observability"* — all in plain code, all diffable, all running in the same Docker image as the API.
+The layout is the real win. I can write a template that says *lead with the first project, suppress the second, bold these specific skills, and only render the "Key Technologies" sidebar if the job description mentions "observability"*. All in plain code, all diffable, all running in the same Docker image as the API.
 
 ### Why SQLite, not Postgres
 
@@ -65,7 +65,7 @@ SQLite is a single file on a Docker volume. Back it up with `cp`. Restore it wit
 
 ### Why API keys, not OAuth
 
-This is a self-hosted tool called by *agents I control*. There's no third-party login, no public sign-up, no scope negotiation. Every caller — n8n, a Python script, a LangChain tool — gets an API key created in the dashboard. The key goes in an `Authorization: Bearer` header, the API hashes it, looks it up, and serves the request.
+This is a self-hosted tool called by *agents I control*. There's no third-party login, no public sign-up, no scope negotiation. Every caller (n8n, a Python script, a LangChain tool) gets an API key created in the dashboard. The key goes in an `Authorization: Bearer` header, the API hashes it, looks it up, and serves the request.
 
 If a key leaks, you delete it in the dashboard and make a new one. That's the entire key-management UX.
 
@@ -117,7 +117,7 @@ Open `http://localhost:3000`, paste the key when prompted, create a master resum
 
 ## What this isn't
 
-It's not an ATS-scoring tool, not a job-board aggregator, and not a replacement for an actual job application. It's a single, well-scoped endpoint that solves one problem — *turn this master resume into a job-specific PDF* — and gets out of the way.
+It's not an ATS-scoring tool, not a job-board aggregator, and not a replacement for an actual job application. It's a single, well-scoped endpoint that solves one problem, *turn this master resume into a job-specific PDF*, and gets out of the way.
 
 If you want a scraper, write one (or use mine). If you want a skill-gap analyzer, run an LLM agent. If you want to apply to the job, you still have to do that. This is the piece in the middle that takes the agent's decision and produces the deliverable.
 

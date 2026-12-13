@@ -52,15 +52,15 @@
 </script>
 
 <Seo
-  title="Projects — Ajinkya Gokhale"
+  title="Projects by Ajinkya Gokhale | AWS, IoT, Serverless & AI"
   path="/projects"
-  description="Selected projects by Ajinkya Gokhale — IoT platforms, serverless applications and computer vision."
+  description="Cloud, IoT and AI projects by Ajinkya Gokhale: a serverless AWS email platform, an AI resume tailoring API, ESP32 tooling, computer vision and IoT systems."
 />
 
 <PageHeader
   eyebrow="Selected work"
   title="Projects"
-  intro="Things I've designed, built and shipped — from IoT fleets to serverless platforms."
+  intro="Cloud, IoT and AI projects I have designed, built and shipped, from AWS serverless platforms to embedded hardware."
 />
 
 <!-- Projects — grouped by category into two-column grids. -->
@@ -184,7 +184,7 @@
 {/each}
 
 <section class="shell pt-14" use:reveal>
-  <h2 class="font-display text-2xl font-semibold text-ink">Technical toolkit</h2>
+  <h2 class="font-display text-2xl font-semibold text-ink">Technical skills</h2>
   <div class="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
     {#each categories as cat, i}
       <div class="rounded-2xl border border-line bg-paper-2 p-5">

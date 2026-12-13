@@ -3,9 +3,9 @@ import { getPosts } from '$lib/posts';
 export const prerender = true;
 
 const SITE = 'https://ajinkyagokhale.com';
-const TITLE = 'Ajinkya Gokhale — Software Engineer';
+const TITLE = 'Ajinkya Gokhale | Cloud, Platform & AI Engineer';
 const DESCRIPTION =
-  'Notes on engineering, IoT, AWS cloud and building things, by Ajinkya Gokhale — software engineer based in Stuttgart, Germany.';
+  'Engineering notes on AWS, IoT, automation and AI agents by Ajinkya Gokhale, cloud, platform and IoT engineer in Stuttgart, Germany.';
 
 const escape = (str = '') =>
   str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

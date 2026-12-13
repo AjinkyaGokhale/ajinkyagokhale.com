@@ -1,7 +1,7 @@
 <script>
   let {
-    title = 'Ajinkya Gokhale — Software Engineer | IoT, Cloud & Systems',
-    description = 'Ajinkya Gokhale is a software engineer specialising in IoT infrastructure, AWS cloud architecture, embedded systems and full-stack development. Founding engineer at Nineti GmbH, based in Stuttgart.',
+    title = 'Ajinkya Gokhale | Cloud, Platform & AI Engineer · AWS, IoT',
+    description = 'Ajinkya Gokhale is an AWS Certified cloud, platform and AI engineer in Stuttgart who built IoT infrastructure for 10,000+ devices. Available now for full-time roles.',
     path = '/',
     image = '/img/avatar.png',
     type = 'website'
