@@ -31,7 +31,7 @@
 
   const permissions = [
     ['storage', 'Keeps the data listed above on your device.'],
-    ['alarms', 'Ends each focus session or break on time, even when no Lull tab is open.'],
+    ['alarms', 'Ends each focus session or break on time, even when no Foki tab is open.'],
     [
       'offscreen',
       'Plays ambient sound and the end-of-session chime from a hidden extension page, so audio continues while you work in other tabs.'
@@ -39,26 +39,26 @@
     ['notifications', 'Shows a silent notification when a session or break ends.'],
     [
       'https://stoic.tekloon.net/*',
-      'Lets the new-tab page request a Stoic saying (see Network requests). Lull has no other host access.'
+      'Lets the new-tab page request a Stoic saying (see Network requests). Foki has no other host access.'
     ]
   ];
 </script>
 
 <Seo
-  title="Lull Privacy Policy | Ajinkya Gokhale"
-  path="/lull-privacy-policy"
-  description="Privacy policy for Lull: Calm Focus New Tab, a Chrome extension by Ajinkya Gokhale. Lull collects no personal data and keeps everything in your browser."
+  title="Foki Privacy Policy | Ajinkya Gokhale"
+  path="/foki-privacy-policy"
+  description="Privacy policy for Foki: Calm Focus New Tab, a Chrome extension by Ajinkya Gokhale. Foki collects no personal data and keeps everything in your browser."
 />
 
 <PageHeader
-  eyebrow="Lull · Chrome extension"
+  eyebrow="Foki · Chrome extension"
   title="Privacy policy"
-  intro="Lull: Calm Focus New Tab is built to keep your data on your own device. This page explains exactly what the extension stores, what it sends over the network, and why it asks for each permission."
+  intro="Foki: Calm Focus New Tab is built to keep your data on your own device. This page explains exactly what the extension stores, what it sends over the network, and why it asks for each permission."
 />
 
 <article class="shell pb-20 pt-8" use:reveal>
   <p class="font-body text-sm text-ink-3">
-    Last updated {updated} · Applies to Lull version 1.0.0 and later
+    Last updated {updated} · Applies to Foki version 1.0.0 and later
   </p>
 
   <div
@@ -80,26 +80,26 @@
   <div class="prose-warm mt-10">
     <h2 id="who">Who we are</h2>
     <p>
-      Lull is a Chrome extension (Manifest V3) made and maintained by
+      Foki is a Chrome extension (Manifest V3) made and maintained by
       <a href="https://ajinkyagokhale.com/">Ajinkya Gokhale</a>, an individual developer based in
       Stuttgart, Germany. It replaces Chrome's new-tab page with a clock, your tasks for the day, a
       Pomodoro focus timer with soft ambient sound, and a daily Stoic saying. This policy covers the
-      Lull extension only.
+      Foki extension only.
     </p>
 
-    <h2 id="collect">What data Lull collects</h2>
+    <h2 id="collect">What data Foki collects</h2>
     <p>
-      <strong>The developer collects no personal data.</strong> Lull has no servers, no user accounts,
+      <strong>The developer collects no personal data.</strong> Foki has no servers, no user accounts,
       no analytics or crash reporting, no advertising, and no tracking of any kind. Nothing you type or
-      choose in Lull is transmitted to the developer.
+      choose in Foki is transmitted to the developer.
     </p>
 
-    <h2 id="stored">What Lull stores on your device</h2>
+    <h2 id="stored">What Foki stores on your device</h2>
     <p>
-      To work, Lull saves the following in your browser's extension storage (<code
+      To work, Foki saves the following in your browser's extension storage (<code
         >chrome.storage.local</code
-      >). It never leaves your device through Lull, and it is not synced to your Google account by
-      Lull.
+      >). It never leaves your device through Foki, and it is not synced to your Google account by
+      Foki.
     </p>
     <ul>
       {#each stored as [what, detail]}
@@ -107,27 +107,27 @@
       {/each}
     </ul>
     <p>
-      Lull also keeps a few short-lived values for the current browser session (for example whether
+      Foki also keeps a few short-lived values for the current browser session (for example whether
       a sound preview is playing). These are held in memory by Chrome and cleared when the browser
       closes.
     </p>
     <p>
-      Lull does not read your browsing history, bookmarks, open tabs, cookies, location, contacts or
+      Foki does not read your browsing history, bookmarks, open tabs, cookies, location, contacts or
       the content of any web page.
     </p>
 
     <h2 id="network">Network requests</h2>
     <p>
-      Lull makes <strong>one kind of network request</strong>. When <strong>Sayings</strong> are
+      Foki makes <strong>one kind of network request</strong>. When <strong>Sayings</strong> are
       turned on, the new-tab page sends a plain <code>GET</code> request to
-      <code>https://stoic.tekloon.net/stoic-quote</code> to fetch a random Stoic quote. Lull tops up a
+      <code>https://stoic.tekloon.net/stoic-quote</code> to fetch a random Stoic quote. Foki tops up a
       small queue of sayings in the background so one appears instantly on each new tab.
     </p>
     <ul>
       <li>The request is sent without cookies or credentials, and contains none of your data.</li>
       <li>
         Like any web request, it exposes your IP address and standard browser headers (such as the
-        user agent) to that server. It is run by an independent third party, and Lull and the
+        user agent) to that server. It is run by an independent third party, and Foki and the
         developer do not control or receive what that server logs. See the service's own terms and
         policy for how it handles requests.
       </li>
@@ -136,7 +136,7 @@
         discarded.
       </li>
       <li>
-        If you turn <strong>Sayings</strong> off in Settings, or you are offline, Lull makes no requests
+        If you turn <strong>Sayings</strong> off in Settings, or you are offline, Foki makes no requests
         and falls back to a built-in collection of public-domain sayings that ships inside the extension.
       </li>
     </ul>
@@ -146,9 +146,9 @@
       click them.
     </p>
 
-    <h2 id="permissions">Why Lull asks for each permission</h2>
+    <h2 id="permissions">Why Foki asks for each permission</h2>
     <p>
-      Lull requests the minimum permissions it needs. None of them is used to read or collect your
+      Foki requests the minimum permissions it needs. None of them is used to read or collect your
       browsing data.
     </p>
     <ul>
@@ -159,7 +159,7 @@
 
     <h2 id="sharing">Sharing, selling and advertising</h2>
     <p>
-      Lull does not sell, rent, trade or share user data, and does not use it for advertising,
+      Foki does not sell, rent, trade or share user data, and does not use it for advertising,
       profiling, creditworthiness or any purpose unrelated to the extension's single purpose: a calm
       new-tab page with a focus timer. The use of information received from Google APIs will adhere
       to the
@@ -170,16 +170,16 @@
 
     <h2 id="code">Remote code</h2>
     <p>
-      Lull does not load or run remote code. All JavaScript ships inside the extension package and
+      Foki does not load or run remote code. All JavaScript ships inside the extension package and
       is reviewed by the Chrome Web Store.
     </p>
 
     <h2 id="control">Your control over your data</h2>
     <ul>
-      <li>Edit or clear your name, tasks and settings at any time inside Lull.</li>
+      <li>Edit or clear your name, tasks and settings at any time inside Foki.</li>
       <li>Turn <strong>Sayings</strong> off in Settings to stop all network requests.</li>
       <li>
-        Uninstall Lull from <code>chrome://extensions</code> to delete everything it stored on your device.
+        Uninstall Foki from <code>chrome://extensions</code> to delete everything it stored on your device.
       </li>
     </ul>
     <p>
@@ -192,7 +192,7 @@
     <h2 id="security">Security</h2>
     <p>
       Data stays inside Chrome's sandboxed extension storage on your device and is protected by your
-      operating system account and Chrome profile. Lull runs under Manifest V3's default
+      operating system account and Chrome profile. Foki runs under Manifest V3's default
       content-security policy, which blocks remote code, and makes only the single outbound request
       described above, over HTTPS. Anyone with access to your unlocked computer and Chrome profile
       could view locally stored tasks, so avoid putting sensitive information in them on a shared
@@ -201,7 +201,7 @@
 
     <h2 id="children">Children</h2>
     <p>
-      Lull is not directed at children under 13 (or the minimum age in your country) and knowingly
+      Foki is not directed at children under 13 (or the minimum age in your country) and knowingly
       collects no personal information from anyone.
     </p>
 
@@ -214,7 +214,7 @@
 
     <h2 id="changes">Changes to this policy</h2>
     <p>
-      If Lull's data practices change, for example a new permission or a new network request, this
+      If Foki's data practices change, for example a new permission or a new network request, this
       page will be updated at the same address with a new date at the top, and the change will be
       noted in the extension's release notes. Material changes will ship in a new version of the
       extension.
@@ -222,7 +222,7 @@
 
     <h2 id="contact">Contact</h2>
     <p>
-      Questions about this policy or about Lull's privacy practices:
+      Questions about this policy or about Foki's privacy practices:
       <a href="mailto:hi@ajinkyagokhale.com">hi@ajinkyagokhale.com</a>.
     </p>
   </div>
