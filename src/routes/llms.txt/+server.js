@@ -22,6 +22,7 @@ export function GET() {
 - Website: ${SITE}
 - GitHub: https://github.com/AjinkyaGokhale
 - LinkedIn: https://www.linkedin.com/in/gokhaleajinkya/
+- XING: https://www.xing.com/profile/AjinkyaPrashant_Gokhale
 - Email: hi@ajinkyagokhale.com
 - Available now for: cloud, platform, DevOps, IoT, backend and AI engineer roles
 

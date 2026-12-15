@@ -4,6 +4,7 @@
   import Seo from '$lib/components/Seo.svelte';
   import { ui } from '$lib/i18n/ui.js';
   import credly from '$lib/data/credly.json';
+  import { icons } from '$lib/icons';
 
   const about = $derived($t.about);
   const p = $derived($t.aboutPage);
@@ -81,7 +82,21 @@
         rel="noopener noreferrer"
         class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-body text-sm font-semibold text-paper transition-colors hover:bg-accent"
       >
-        LinkedIn <span aria-hidden="true">↗</span>
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"
+          ><path d={icons.linkedin} /></svg
+        >
+        LinkedIn
+      </a>
+      <a
+        href="https://www.xing.com/profile/AjinkyaPrashant_Gokhale"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-body text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
+      >
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"
+          ><path d={icons.xing} /></svg
+        >
+        XING
       </a>
       <a
         href="https://github.com/AjinkyaGokhale"
@@ -89,12 +104,18 @@
         rel="noopener noreferrer"
         class="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-body text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
       >
-        GitHub <span aria-hidden="true">↗</span>
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"
+          ><path d={icons.github} /></svg
+        >
+        GitHub
       </a>
       <a
         href="mailto:hi@ajinkyagokhale.com"
         class="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 font-body text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
       >
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor" aria-hidden="true"
+          ><path d={icons.email} /></svg
+        >
         {p.email}
       </a>
     </div>

@@ -40,6 +40,7 @@ export const ui = {
           cta: 'hi@ajinkyagokhale.com'
         }
       },
+      askAi: 'Ask AI about me',
       askAiLabel: (name) => `Ask ${name} about me`,
       askAiPrompt:
         "Tell me about Ajinkya Gokhale (https://ajinkyagokhale.com), a cloud and platform engineer in Stuttgart. Summarise Ajinkya's experience, skills and projects, and what kind of cloud, platform, infrastructure or IoT role would be a good fit.",
@@ -183,6 +184,7 @@ export const ui = {
           cta: 'hi@ajinkyagokhale.com'
         }
       },
+      askAi: 'KI nach mir fragen',
       askAiLabel: (name) => `${name} nach mir fragen`,
       askAiPrompt:
         'Erzähl mir etwas über Ajinkya Gokhale (https://ajinkyagokhale.com), Cloud- und Plattform-Engineer in Stuttgart. Fasse Ajinkyas Erfahrung, Fähigkeiten und Projekte zusammen und welche Cloud-, Plattform-, Infrastruktur- oder IoT-Rolle gut passen würde.',
