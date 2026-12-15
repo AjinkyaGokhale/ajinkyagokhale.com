@@ -7,9 +7,9 @@
 </script>
 
 <Seo
-  title="Workbench — Ajinkya Gokhale"
+  title="Tech Stack | Ajinkya Gokhale's Cloud, DevOps & Hardware Tools"
   path="/workbench"
-  description="The tools, languages and gear Ajinkya Gokhale builds with."
+  description="The tech stack Ajinkya Gokhale builds with: AWS, Terraform, CDK, Docker, Kubernetes, Python, Go, TypeScript, ESP32, KiCad and a self-hosted homelab."
 />
 
 <PageHeader eyebrow="On my bench" title={$t.workbench.title} intro={$t.workbench.intro} />

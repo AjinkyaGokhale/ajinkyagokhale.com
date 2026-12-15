@@ -2,11 +2,11 @@
 export const workbench = [
   {
     group: 'Languages',
-    note: 'Language-agnostic — whatever the problem needs.',
+    note: 'Language-agnostic: whatever the problem needs.',
     items: ['Python', 'C / C++', 'TypeScript', 'Go', 'Java', 'Embedded C (ESP32)']
   },
   {
-    group: 'Cloud & Infra',
+    group: 'Cloud, DevOps & Infra',
     note: 'AWS-first, IaC always.',
     items: [
       'AWS (Lambda · EC2 · DynamoDB · IoT Core · SES)',
@@ -42,7 +42,7 @@ export const workbench = [
       'Nextcloud',
       'Personal K8s cluster',
       'Prometheus',
-      'Local LLMs (quantized)'
+      'Local LLMs and AI agents (quantized)'
     ]
   }
 ];

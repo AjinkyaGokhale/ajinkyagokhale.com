@@ -24,7 +24,7 @@ export default {
         body: ['"Hanken Grotesk"', 'system-ui', 'sans-serif']
       },
       maxWidth: {
-        shell: '1080px',
+        shell: '1280px',
         read: '680px'
       },
       boxShadow: {

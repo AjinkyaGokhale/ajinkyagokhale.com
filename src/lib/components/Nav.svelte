@@ -19,9 +19,11 @@
   }
 </script>
 
-<header class="sticky top-0 z-50 border-b border-line/70 bg-paper/80 backdrop-blur-md">
+<header
+  class="sticky top-0 z-50 transform-gpu border-b border-line/70 bg-paper/80 backdrop-blur-md [-webkit-backface-visibility:hidden]"
+>
   <nav class="shell flex h-16 items-center justify-between gap-4">
-    <a href="/" class="group flex items-center" aria-label="Ajinkya Gokhale — Home">
+    <a href="/" class="group flex items-center" aria-label="Ajinkya Gokhale, home">
       <img
         src="/static/agok.dev.svg"
         alt="agok.dev"

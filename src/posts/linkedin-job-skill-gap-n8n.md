@@ -19,7 +19,7 @@ my resume with DeepSeek, and writes a skill gap report for the
 jobs that pass the bar.
 
 This is the workflow I actually use. It's not a tutorial dressed
-up as a personal post — it's a personal post that happens to
+up as a personal post. It's a personal post that happens to
 show you the build, in case you want one too.
 
 ## What the n8n LinkedIn job scraper does
@@ -52,7 +52,7 @@ n8n LinkedIn job scraper.
 
 The first version of this workflow skipped the relevance check
 and ran the skill gap analysis on every scraped listing. That
-worked, but it was wasteful — the deeper analysis is the
+worked, but it was wasteful: the deeper analysis is the
 expensive call, and most of the jobs I scrape aren't worth it.
 Splitting the work into a cheap filter and an expensive analysis
 meant I pay the model bill only on the listings that actually
@@ -67,37 +67,37 @@ output is cleaner.
 
 The node-by-node flow:
 
-1. **Webhook** — POST endpoint, accepts a LinkedIn search URL
+1. **Webhook**: POST endpoint, accepts a LinkedIn search URL
    as a query parameter.
-2. **Set** — pulls the URL out of the webhook payload and sets
+2. **Set**: pulls the URL out of the webhook payload and sets
    it as a workflow variable.
-3. **Scrape Jobs** — calls a scraper (Apify, Bright Data, or
+3. **Scrape Jobs**: calls a scraper (Apify, Bright Data, or
    your own HTTP Request node pointing at a scraping actor)
    with the LinkedIn URL.
-4. **Normalisation** — a Code node that flattens the scraper
+4. **Normalisation**: a Code node that flattens the scraper
    response into a clean JSON array of `{title, company,
    description, link}` objects.
-5. **Upsert row(s)** — first database write, persists the
+5. **Upsert row(s)**: first database write, persists the
    scraped jobs.
-6. **Andy-Resume** — a Google Drive node that pulls my resume
+6. **Andy-Resume**: a Google Drive node that pulls my resume
    as a document.
-7. **Combiner** — merges the scraped jobs array with the resume
+7. **Combiner**: merges the scraped jobs array with the resume
    document so the next agent sees both.
-8. **relevance-checking-agent + DeepSeek Chat Model** — scores
+8. **relevance-checking-agent + DeepSeek Chat Model**: scores
    each job against the resume. Returns a JSON object with a
    `score` field.
-9. **Parse Score** — extracts the score as a number.
-10. **If** — branches on the score threshold.
-11. **Delete row(s) / Update Processed** — one of two database
+9. **Parse Score**: extracts the score as a number.
+10. **If**: branches on the score threshold.
+11. **Delete row(s) / Update Processed**: one of two database
     operations depending on the branch.
-12. **Prepare-Subflow-Data** — shapes the data for the second
+12. **Prepare-Subflow-Data**: shapes the data for the second
     agent.
-13. **skill-gap-analysis-agent + DeepSeek Chat Model** —
+13. **skill-gap-analysis-agent + DeepSeek Chat Model**:
     produces the structured skill gap report.
-14. **Code in JavaScript1** — flattens the agent's output.
-15. **Upsert row(s)** — second database write, persists the
+14. **Code in JavaScript1**: flattens the agent's output.
+15. **Upsert row(s)**: second database write, persists the
     report.
-16. **Create a document / Update a document** — writes the
+16. **Create a document / Update a document**: writes the
     final report to a Google Doc.
 
 Each step is one or two minutes to wire up once you know what

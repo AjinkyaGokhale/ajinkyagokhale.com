@@ -1,4 +1,5 @@
 <script>
+  import { icons } from '$lib/icons';
   import { t } from '$lib/i18n';
 
   const year = new Date().getFullYear();
@@ -13,9 +14,18 @@
   ];
 
   const socials = [
-    { label: 'GitHub', href: 'https://github.com/AjinkyaGokhale' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/gokhaleajinkya/' },
-    { label: 'Email', href: 'mailto:hi@ajinkyagokhale.com' }
+    { label: 'GitHub', href: 'https://github.com/AjinkyaGokhale', icon: icons.github },
+    {
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/gokhaleajinkya/',
+      icon: icons.linkedin
+    },
+    {
+      label: 'XING',
+      href: 'https://www.xing.com/profile/AjinkyaPrashant_Gokhale',
+      icon: icons.xing
+    },
+    { label: 'Email', href: 'mailto:hi@ajinkyagokhale.com', icon: icons.email }
   ];
 
   function toTop() {
@@ -66,11 +76,13 @@
                 rel="noopener"
                 class="group inline-flex items-center gap-1.5 font-body text-sm text-ink-2 transition-colors hover:text-accent"
               >
-                {link.label}
-                <span
-                  class="text-ink-3 transition-transform group-hover:translate-x-0.5 group-hover:text-accent"
-                  aria-hidden="true">↗</span
+                <svg
+                  viewBox="0 0 24 24"
+                  class="h-4 w-4 text-ink-3 transition-colors group-hover:text-accent"
+                  fill="currentColor"
+                  aria-hidden="true"><path d={link.icon} /></svg
                 >
+                {link.label}
               </a>
             </li>
           {/each}

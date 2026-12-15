@@ -7,8 +7,8 @@ export const translations = {
       resume: 'Resume'
     },
     hero: {
-      bioMain: `Founding engineer at Nineti GmbH, building IoT infrastructure at scale — managing production devices on AWS. I work across the full stack: PCB design, embedded firmware, distributed systems, and system design from HLD to deployment. Language-agnostic — C, Python, TypeScript, whatever the problem needs. Based in Stuttgart, tinkering with homelabs and local LLMs in my spare time. Currently writing my Master's thesis — `,
-      bioHighlight: `available full-time from Oct 2026.`,
+      bioMain: `Founding engineer at Nineti GmbH, building IoT infrastructure at scale, managing production devices on AWS. I work across the full stack: PCB design, embedded firmware, distributed systems, and system design from HLD to deployment. Language-agnostic, C, Python, TypeScript, whatever the problem needs. Based in Stuttgart, tinkering with homelabs and local LLMs in my spare time. Currently writing my Master's thesis`,
+      bioHighlight: `available for full-time roles now.`,
       tags: ['IoT & Cloud', 'Embedded Systems', 'Full-Stack', 'AWS Certified'],
       copyEmail: 'Copy Email',
       copied: 'Copied!',
@@ -21,54 +21,39 @@ export const translations = {
       locationLabel: '## Location',
       location: 'Stuttgart, Germany',
       roleLabel: '## Role',
-      roleText: `MSc. Infotech student at University of Stuttgart (Computer Hardware/Software Engineering) and Working Student at Nineti GmbH — founding engineer building IoT infrastructure from the ground up: hardware, firmware, cloud, and frontend.`,
+      roleText: `Cloud, platform and IoT engineer in Stuttgart. As Founding Engineer at Nineti GmbH I built and ran IoT infrastructure for 10,000+ devices on AWS. I work across cloud architecture, Kubernetes, infrastructure as code, AI agents and embedded firmware. AWS Certified, MSc from the University of Stuttgart, and available now for cloud, platform, DevOps and AI engineer roles.`,
       backgroundLabel: '## Background',
-      backgroundText: `B.Tech in Electronics & Telecommunications from VJTI Mumbai (GPA 8.32/10). Started with PCB design and embedded firmware on ESP32/Arduino, then expanded into cloud architecture and full-stack development.`,
+      backgroundText: `I started in hardware with a B.Tech in Electronics & Telecommunications from VJTI Mumbai (GPA 8.32/10), designing PCBs and writing embedded firmware for ESP32 and Arduino. From there I moved up the stack into AWS cloud architecture, infrastructure as code, Kubernetes and full-stack development. At Nineti I ran production IoT infrastructure on AWS, and I'm AWS Certified (Solutions Architect – Associate, AI Practitioner) and build AI agents and LLM automations on my own hardware.`,
       currentlyLabel: '## Currently',
       currently: [
-        `Writing Master's thesis @ University of Stuttgart`,
-        `Scaling Stromleser IoT to 10,000+ devices on AWS`,
-        `Growing SwapMails — serverless email, 1000+ users`,
-        `Available for full-time roles from October 2026`
+        `Looking for my next full-time cloud, platform or AI engineering role`,
+        `Building AI agents and LLM automations on local hardware`,
+        `Growing SwapMails, a serverless AWS email platform with 1,000+ users`,
+        `Developing APIMyResume, a self-hosted AI resume tailoring API`
       ],
       skillMatrixInit: '[SKILL_MATRIX] Proficiency levels initialized...',
-      certified: '✓ certified',
       skills: [
-        { label: 'AWS Cloud (Lambda, EC2, DynamoDB, IoT…)', pct: 92 },
-        { label: 'Python / C/C++ / Embedded Firmware', pct: 85 },
-        { label: 'IoT & Hardware Design (KiCad, ESP32)', pct: 82 },
-        { label: 'React.js / TypeScript / Node.js', pct: 80 },
-        { label: 'Infrastructure as Code (CDK v2, Terraform)', pct: 78 },
-        { label: 'Docker / CI-CD / Linux Admin', pct: 75 }
+        { label: 'AWS Cloud (Lambda, EC2, DynamoDB, IoT…)' },
+        { label: 'Python / C/C++ / Embedded Firmware' },
+        { label: 'IoT & Hardware Design (KiCad, ESP32)' },
+        { label: 'React.js / TypeScript / Node.js' },
+        { label: 'Infrastructure as Code (CDK v2, Terraform)' },
+        { label: 'Docker / Kubernetes / CI/CD / Linux' }
       ],
       hobbies: [
         {
           label: 'Local LLMs',
-          desc: 'Optimizing inference, quantized models, open-source AI on personal hardware'
+          desc: 'Running and optimising open-source LLMs and AI agents on my own hardware with quantized models'
         },
         {
           label: 'Self-Hosting',
-          desc: 'Home Assistant & Nextcloud on a personal Kubernetes cluster'
+          desc: 'Home Assistant and Nextcloud on my own Kubernetes cluster'
         },
         {
           label: 'Homelab',
-          desc: 'Container orchestration, networking, infrastructure automation'
+          desc: 'Container orchestration, networking and infrastructure automation'
         },
         { label: 'Tech Content', desc: 'Built GPHReviews to 42K+ YouTube subscribers (2017–2023)' }
-      ],
-      certs: [
-        {
-          name: 'AWS Certified AI Practitioner',
-          issuer: 'Amazon Web Services',
-          category: 'aws',
-          date: 'Nov 2025'
-        },
-        {
-          name: 'AWS Certified Solutions Architect',
-          issuer: 'Amazon Web Services',
-          category: 'aws',
-          date: 'Nov 2025'
-        }
       ],
       learningCerts: [
         { name: 'Agile Foundations', issuer: 'LinkedIn' },
@@ -90,7 +75,7 @@ export const translations = {
         { name: 'Business Etiquette: Phone, Email, and Text', issuer: 'LinkedIn' },
         { name: 'Proven Tips for Managing Your Time', issuer: 'LinkedIn' },
         { name: 'Teamwork Foundations', issuer: 'LinkedIn' },
-        { name: 'Learn C++ Programming — Beginner to Advance', issuer: 'Udemy' }
+        { name: 'Learn C++ Programming: Beginner to Advance', issuer: 'Udemy' }
       ],
       learningTitle: 'Learning & Development',
       langs: [
@@ -152,13 +137,13 @@ export const translations = {
       projects: [
         {
           name: 'APIMyResume',
-          subtitle: 'Tailored resume API',
+          subtitle: 'AI resume tailoring API',
           period: 'Jun 2025 – Present',
           status: 'Live',
           category: 'Products',
-          desc: 'Self-hosted REST API that keeps one master resume and turns it into unlimited tailored PDFs — render an existing base, generate a fresh targeted version, or let an AI agent rewrite bullets and inject keywords per job.',
+          desc: 'Self-hosted REST API that keeps one master resume and turns it into a tailored, ATS-friendly PDF for every job. Render an existing base, generate a fresh targeted version, or let an AI agent rewrite bullets and add keywords per job description.',
           bullets: [
-            'Bun + Hono + SQLite, ~400 lines of TypeScript — single Docker image',
+            'Bun, Hono and SQLite in about 400 lines of TypeScript, shipped as a single Docker image',
             'Native Typst render pipeline, pixel-perfect PDFs in milliseconds',
             'AI-agent friendly: GET /content + PATCH /bases rewire bullets and skills for the job',
             'Built-in dashboard for browsing resumes, previewing PDFs, and managing API keys'
@@ -170,13 +155,13 @@ export const translations = {
         },
         {
           name: 'SwapMails',
-          subtitle: 'Serverless email platform',
+          subtitle: 'AWS serverless email platform',
           period: 'Jan 2025 – Present',
           status: 'Live',
           category: 'Products',
-          desc: 'Event-driven serverless disposable email platform — GDPR-compliant, AES-256 encryption, and 95% cheaper to run than traditional hosting.',
+          desc: 'Event-driven, serverless disposable email platform on AWS. GDPR-compliant with AES-256 encryption, and 95% cheaper to run than traditional hosting.',
           bullets: [
-            'Serverless AWS backend — Lambda, SES, DynamoDB, CDK v2',
+            'Serverless AWS backend on Lambda, SES and DynamoDB, deployed with AWS CDK v2',
             'Chrome extension on the Web Store with 500+ active users',
             'GDPR-compliant with AES-256 encryption'
           ],
@@ -186,10 +171,10 @@ export const translations = {
         },
         {
           name: 'ESP Flasher',
-          subtitle: 'Desktop firmware flasher',
+          subtitle: 'ESP32 firmware flashing tool',
           status: 'Open source',
           category: 'Products',
-          desc: 'A JavaFX desktop app for flashing firmware to Espressif chips without the command line.',
+          desc: 'Open-source JavaFX desktop app for flashing firmware to ESP32 and ESP8266 chips without the command line.',
           bullets: [
             'JavaFX GUI wrapping the official esptool',
             'One-click ESP32/ESP8266 flashing with auto port detection',
@@ -202,7 +187,7 @@ export const translations = {
         },
         {
           name: 'Gesture Recognition',
-          subtitle: 'Computer vision',
+          subtitle: 'Computer vision and machine learning',
           period: 'Jan 2023',
           status: 'Research',
           category: "Bachelor's project",
@@ -218,12 +203,12 @@ export const translations = {
         },
         {
           name: 'Smart Parking System',
-          subtitle: 'IoT & embedded',
+          subtitle: 'IoT and embedded system',
           period: 'Jun 2022',
           status: 'School project',
           category: 'School projects',
           image: '/img/projects/smart-parking.avif',
-          desc: 'Detects free parking slots and shows live availability before drivers enter the lot.',
+          desc: 'Raspberry Pi IoT system that detects free parking slots and streams live availability over MQTT before drivers enter the lot.',
           bullets: [
             'Real-time slot detection with IR proximity sensors',
             'Live availability streamed over MQTT to a mobile dashboard',
@@ -239,7 +224,7 @@ export const translations = {
           status: 'School project',
           category: 'School projects',
           image: '/img/projects/wearable.avif',
-          desc: 'A handheld guidance device that helps visually impaired users detect obstacles and share their location.',
+          desc: 'Arduino-based handheld device that helps visually impaired users detect obstacles and share their GPS location.',
           bullets: [
             'Ultrasonic obstacle detection with variable-frequency audio alerts',
             'Emergency GPS location sharing via SMS over GSM',
@@ -255,15 +240,15 @@ export const translations = {
       eduTitle: 'EDUCATION.LOG',
       timeline: [
         {
-          period: 'Feb 2024 – Present',
+          period: 'Feb 2024 – Oct 2026',
           company: 'Nineti GmbH (Startup)',
-          role: 'Working Student · Former Intern',
+          role: 'Founding Engineer (Working Student)',
           location: 'Stuttgart, Germany',
           bullets: [
-            'Founding Engineer: Spearheaded development of Stromleser IoT devices, mobile app, and AWS backend infrastructure.',
-            'AWS Cloud: Scalable infrastructure managing 10,000+ IoT devices via EC2, Lambda, DynamoDB, IoT Core — 99.9% uptime.',
-            'Hardware Design: Designed and tested 20+ electronic circuits using KiCad (PCB design, component selection).',
-            'Firmware Optimization: 25% reduction in response time and improved power efficiency for battery-operated devices.'
+            'Founding Engineer: led development of the Stromleser IoT devices, mobile app and AWS backend infrastructure. Started as an intern in Feb 2024.',
+            'AWS Cloud: built scalable infrastructure that managed 10,000+ IoT devices on EC2, Lambda, DynamoDB and AWS IoT Core with 99.9% uptime.',
+            'Hardware Design: designed and tested 20+ electronic circuits in KiCad, from PCB layout to component selection.',
+            'Firmware Optimisation: cut response time by 25% and improved power efficiency for battery-operated ESP32 devices.'
           ],
           tags: ['AWS', 'IoT Core', 'DynamoDB', 'Lambda', 'KiCad', 'Firmware', 'ESP32']
         },
@@ -273,7 +258,7 @@ export const translations = {
           role: 'Full Stack Developer Intern',
           location: 'Pune, India',
           bullets: [
-            'Developed responsive web apps with HTML5, CSS3, JavaScript — cross-browser & mobile-first.',
+            'Developed responsive, mobile-first web apps with HTML5, CSS3 and JavaScript.',
             'Implemented database solutions with SQL and ORM frameworks, optimizing query performance.',
             'Collaborated via Git and agile methodologies, maintaining quality through peer reviews and CI.'
           ],
@@ -294,7 +279,7 @@ export const translations = {
       ],
       education: [
         {
-          period: 'Oct 2023 – Present',
+          period: 'Oct 2023 – 2026',
           institution: 'University of Stuttgart',
           degree: 'MSc. Infotech',
           detail: 'Major: Computer Hardware/Software Engineering',
@@ -333,9 +318,9 @@ export const translations = {
       },
       education: [
         {
-          period: 'Oct 2023 – Present',
+          period: 'Oct 2023 – 2026',
           title: 'University of Stuttgart',
-          subtitle: 'MSc. Infotech — Computer Hardware/Software Engineering',
+          subtitle: 'MSc. Infotech: Computer Hardware/Software Engineering',
           location: 'Stuttgart, Germany'
         },
         {
@@ -353,13 +338,13 @@ export const translations = {
       ],
       experience: [
         {
-          period: 'Feb 2024 – Present',
+          period: 'Feb 2024 – Oct 2026',
           title: 'Nineti GmbH (Startup)',
-          subtitle: 'Working Student · Former Intern',
+          subtitle: 'Founding Engineer (Working Student)',
           location: 'Stuttgart, Germany',
           bullets: [
             'Founding Engineer: Spearheaded Stromleser IoT devices, mobile app, and AWS backend infrastructure.',
-            'AWS Cloud: Managing 10,000+ IoT devices via EC2, Lambda, DynamoDB, IoT Core — 99.9% uptime.',
+            'AWS Cloud: Managed 10,000+ IoT devices via EC2, Lambda, DynamoDB, IoT Core, 99.9% uptime.',
             'Hardware Design: Designed and tested 20+ electronic circuits using KiCad.',
             'Firmware Optimization: 25% reduction in response time for battery-operated devices.'
           ],
@@ -371,7 +356,7 @@ export const translations = {
           subtitle: 'Full Stack Developer Intern',
           location: 'Pune, India',
           bullets: [
-            'Built responsive web apps with HTML5, CSS3, JavaScript — mobile-first.',
+            'Built responsive web apps with HTML5, CSS3, JavaScript, mobile-first.',
             'Implemented SQL/ORM database solutions optimizing query performance.',
             'Collaborated via Git and agile; maintained quality through peer reviews and CI.'
           ],
@@ -381,22 +366,22 @@ export const translations = {
       projects: [
         {
           period: 'Jun 2025 – Present',
-          title: 'APIMyResume — Tailored Resume API',
+          title: 'APIMyResume: Tailored Resume API',
           subtitle: 'Bun · Hono · Typst · SQLite',
           bullets: [
             'Self-hosted REST API: keep one master resume, render unlimited tailored PDFs per job.',
             'Native Typst render pipeline; ~400 lines of TypeScript, single Docker image, SQLite storage.',
-            'AI-agent integration via GET /content + PATCH /bases — rewrite bullets, inject keywords, regenerate.',
+            'AI-agent integration via GET /content + PATCH /bases, rewrite bullets, inject keywords, regenerate.',
             'Built-in dashboard for browsing resumes, previewing PDFs, and managing API keys.'
           ],
           tags: ['Bun', 'Hono', 'TypeScript', 'Typst', 'SQLite', 'Docker', 'REST API']
         },
         {
           period: 'Jan 2025 – Present',
-          title: 'SwapMails — AWS Serverless Email Platform',
+          title: 'SwapMails: AWS Serverless Email Platform',
           subtitle: 'Full-Stack Web App & Chrome Extension',
           bullets: [
-            'Serverless arch: Lambda, SES, DynamoDB, CDK v2 — 1,000+ users, 99.9% uptime, 95% cost reduction.',
+            'Serverless arch: Lambda, SES, DynamoDB, CDK v2, 1,000+ users, 99.9% uptime, 95% cost reduction.',
             'Chrome extension on Web Store with 500+ active users; React.js frontend via CloudFront CDN.',
             'RESTful API Gateway serving 10,000+ calls/day; GDPR-compliant with AES-256 encryption.'
           ],
@@ -404,7 +389,7 @@ export const translations = {
         },
         {
           period: 'Jan 2023',
-          title: 'Gesture Recognition — Time-of-Flight Camera',
+          title: 'Gesture Recognition: Time-of-Flight Camera',
           subtitle: 'Python, OpenCV, Computer Vision',
           bullets: [
             '95% accuracy in real-time gesture detection; 20% reduction in false positives via ML filtering.'
@@ -454,7 +439,7 @@ export const translations = {
         ['Hindi', 'Native']
       ],
       extracurricular:
-        'GPHReviews (2017–2023) — Tech content creator with 42,000+ YouTube subscribers; partnerships with iOS developers and tech companies.',
+        'GPHReviews (2017–2023), Tech content creator with 42,000+ YouTube subscribers; partnerships with iOS developers and tech companies.',
       gphReviews: 'GPHReviews'
     },
     footer: {
@@ -472,8 +457,8 @@ export const translations = {
       resume: 'Lebenslauf'
     },
     hero: {
-      bioMain: `Gründungsingenieur bei Nineti GmbH, Aufbau von IoT-Infrastruktur im großen Maßstab — Verwaltung von Produktionsgeräten auf AWS. Ich arbeite über den gesamten Stack: PCB-Design, eingebettete Firmware, verteilte Systeme und Systemdesign von HLD bis Deployment. Sprachunabhängig — C, Python, TypeScript, was auch immer das Problem erfordert. Wohnhaft in Stuttgart, bastle in meiner Freizeit mit Homelabs und lokalen LLMs. Schreibe derzeit meine Masterarbeit — `,
-      bioHighlight: `ab Oktober 2026 in Vollzeit verfügbar.`,
+      bioMain: `Gründungsingenieur bei Nineti GmbH, Aufbau von IoT-Infrastruktur im großen Maßstab, Verwaltung von Produktionsgeräten auf AWS. Ich arbeite über den gesamten Stack: PCB-Design, eingebettete Firmware, verteilte Systeme und Systemdesign von HLD bis Deployment. Sprachunabhängig, C, Python, TypeScript, was auch immer das Problem erfordert. Wohnhaft in Stuttgart, bastle in meiner Freizeit mit Homelabs und lokalen LLMs. Schreibe derzeit meine Masterarbeit`,
+      bioHighlight: `ab sofort in Vollzeit verfügbar.`,
       tags: ['IoT & Cloud', 'Eingebettete Systeme', 'Full-Stack', 'AWS Zertifiziert'],
       copyEmail: 'E-Mail kopieren',
       copied: 'Kopiert!',
@@ -486,56 +471,41 @@ export const translations = {
       locationLabel: '## Standort',
       location: 'Stuttgart, Deutschland',
       roleLabel: '## Rolle',
-      roleText: `MSc. Infotech-Student an der Universität Stuttgart (Computer Hardware/Software Engineering) und Werkstudent bei Nineti GmbH — Gründungsingenieur beim Aufbau der IoT-Infrastruktur von Grund auf: Hardware, Firmware, Cloud und Frontend.`,
+      roleText: `Cloud-, Plattform- und IoT-Engineer in Stuttgart. Als Founding Engineer bei Nineti GmbH habe ich IoT-Infrastruktur für 10.000+ Geräte auf AWS aufgebaut und betrieben. Ich arbeite mit Cloud-Architektur, Kubernetes, Infrastructure as Code, KI-Agenten und Embedded-Firmware. AWS-zertifiziert, MSc der Universität Stuttgart und ab sofort verfügbar für Cloud-, Plattform-, DevOps- und AI-Engineer-Rollen.`,
       backgroundLabel: '## Hintergrund',
-      backgroundText: `B.Tech in Elektronik & Telekommunikation vom VJTI Mumbai (GPA 8,32/10). Begonnen mit PCB-Design und eingebetteter Firmware auf ESP32/Arduino, dann erweitert in Cloud-Architektur und Full-Stack-Entwicklung.`,
+      backgroundText: `Angefangen habe ich in der Hardware, mit einem B.Tech in Elektronik & Telekommunikation vom VJTI Mumbai (GPA 8,32/10), PCB-Design und Embedded-Firmware für ESP32 und Arduino. Von dort ging es den Stack hinauf zu AWS-Cloud-Architektur, Infrastructure as Code, Kubernetes und Full-Stack-Entwicklung. Bei Nineti habe ich produktive IoT-Infrastruktur auf AWS betrieben, ich bin AWS-zertifiziert (Solutions Architect – Associate, AI Practitioner) und baue KI-Agenten und LLM-Automatisierungen auf eigener Hardware.`,
       currentlyLabel: '## Aktuell',
       currently: [
-        `Masterarbeit @ Universität Stuttgart`,
-        `Skalierung von Stromleser IoT auf 10.000+ Geräte auf AWS`,
-        `Wachstum von SwapMails — serverlose E-Mail, 1000+ Nutzer`,
-        `Ab Oktober 2026 für Vollzeitstellen verfügbar`
+        `Auf der Suche nach meiner nächsten Vollzeitstelle in Cloud, Plattform oder AI Engineering`,
+        `Baue KI-Agenten und LLM-Automatisierungen auf lokaler Hardware`,
+        `Ausbau von SwapMails, einer serverlosen AWS-E-Mail-Plattform mit 1.000+ Nutzern`,
+        `Entwicklung von APIMyResume, einer selbstgehosteten KI-API für Lebensläufe`
       ],
       skillMatrixInit: '[SKILL_MATRIX] Kompetenzlevel initialisiert...',
-      certified: '✓ zertifiziert',
       skills: [
-        { label: 'AWS Cloud (Lambda, EC2, DynamoDB, IoT…)', pct: 92 },
-        { label: 'Python / C/C++ / Eingebettete Firmware', pct: 85 },
-        { label: 'IoT & Hardware-Design (KiCad, ESP32)', pct: 82 },
-        { label: 'React.js / TypeScript / Node.js', pct: 80 },
-        { label: 'Infrastructure as Code (CDK v2, Terraform)', pct: 78 },
-        { label: 'Docker / CI-CD / Linux Admin', pct: 75 }
+        { label: 'AWS Cloud (Lambda, EC2, DynamoDB, IoT…)' },
+        { label: 'Python / C/C++ / Eingebettete Firmware' },
+        { label: 'IoT & Hardware-Design (KiCad, ESP32)' },
+        { label: 'React.js / TypeScript / Node.js' },
+        { label: 'Infrastructure as Code (CDK v2, Terraform)' },
+        { label: 'Docker / Kubernetes / CI/CD / Linux' }
       ],
       hobbies: [
         {
           label: 'Lokale LLMs',
-          desc: 'Inferenz-Optimierung, quantisierte Modelle, Open-Source-KI auf eigener Hardware'
+          desc: 'Open-Source-LLMs und KI-Agenten mit quantisierten Modellen auf eigener Hardware betreiben und optimieren'
         },
         {
           label: 'Self-Hosting',
-          desc: 'Home Assistant & Nextcloud auf einem persönlichen Kubernetes-Cluster'
+          desc: 'Home Assistant und Nextcloud auf meinem eigenen Kubernetes-Cluster'
         },
         {
           label: 'Homelab',
-          desc: 'Container-Orchestrierung, Netzwerk, Infrastrukturautomatisierung'
+          desc: 'Container-Orchestrierung, Netzwerk und Infrastrukturautomatisierung'
         },
         {
           label: 'Tech-Content',
           desc: 'GPHReviews auf 42K+ YouTube-Abonnenten gebracht (2017–2023)'
-        }
-      ],
-      certs: [
-        {
-          name: 'AWS Certified AI Practitioner',
-          issuer: 'Amazon Web Services',
-          category: 'aws',
-          date: 'Nov 2025'
-        },
-        {
-          name: 'AWS Certified Solutions Architect',
-          issuer: 'Amazon Web Services',
-          category: 'aws',
-          date: 'Nov 2025'
         }
       ],
       learningCerts: [
@@ -558,7 +528,7 @@ export const translations = {
         { name: 'Business Etiquette: Phone, Email, and Text', issuer: 'LinkedIn' },
         { name: 'Proven Tips for Managing Your Time', issuer: 'LinkedIn' },
         { name: 'Teamwork Foundations', issuer: 'LinkedIn' },
-        { name: 'Learn C++ Programming — Beginner to Advance', issuer: 'Udemy' }
+        { name: 'Learn C++ Programming: Beginner to Advance', issuer: 'Udemy' }
       ],
       learningTitle: 'Lernkurse & Weiterbildung',
       langs: [
@@ -620,13 +590,13 @@ export const translations = {
       projects: [
         {
           name: 'APIMyResume',
-          subtitle: 'Maßgeschneiderte Lebenslauf-API',
+          subtitle: 'KI-Lebenslauf-Tailoring-API',
           period: 'Jun 2025 – Heute',
           status: 'Live',
           category: 'Produkte',
-          desc: 'Selbstgehostete REST-API, die einen Master-Lebenslauf verwaltet und in unbegrenzt viele maßgeschneiderte PDFs verwandelt — bestehende Basis rendern, neue zielgerichtete Version erstellen oder von einem KI-Agenten Bullets und Keywords pro Job umschreiben lassen.',
+          desc: 'Selbstgehostete REST-API, die einen Master-Lebenslauf verwaltet und daraus für jede Stelle ein maßgeschneidertes, ATS-freundliches PDF erzeugt. Bestehende Basis rendern, neue zielgerichtete Version erstellen oder einen KI-Agenten Bullets und Keywords pro Stellenanzeige umschreiben lassen.',
           bullets: [
-            'Bun + Hono + SQLite, ~400 Zeilen TypeScript — ein einzelnes Docker-Image',
+            'Bun, Hono und SQLite in rund 400 Zeilen TypeScript, ausgeliefert als ein Docker-Image',
             'Native Typst-Render-Pipeline, pixelgenaue PDFs in Millisekunden',
             'KI-Agent-fähig: GET /content + PATCH /bases ändern Bullets und Skills pro Stellenausschreibung',
             'Integriertes Dashboard zum Verwalten von Lebensläufen, PDF-Vorschau und API-Keys'
@@ -638,13 +608,13 @@ export const translations = {
         },
         {
           name: 'SwapMails',
-          subtitle: 'Serverlose E-Mail-Plattform',
+          subtitle: 'Serverlose AWS-E-Mail-Plattform',
           period: 'Jan 2025 – Heute',
           status: 'Live',
           category: 'Produkte',
-          desc: 'Event-getriebene serverlose Wegwerf-E-Mail-Plattform — DSGVO-konform, AES-256-Verschlüsselung und 95% günstiger im Betrieb als traditionelles Hosting.',
+          desc: 'Event-getriebene, serverlose Wegwerf-E-Mail-Plattform auf AWS. DSGVO-konform mit AES-256-Verschlüsselung und 95% günstiger im Betrieb als traditionelles Hosting.',
           bullets: [
-            'Serverloses AWS-Backend — Lambda, SES, DynamoDB, CDK v2',
+            'Serverloses AWS-Backend auf Lambda, SES und DynamoDB, deployt mit AWS CDK v2',
             'Chrome-Erweiterung im Web Store mit 500+ aktiven Nutzern',
             'DSGVO-konform mit AES-256-Verschlüsselung'
           ],
@@ -654,10 +624,10 @@ export const translations = {
         },
         {
           name: 'ESP Flasher',
-          subtitle: 'Desktop-Firmware-Flasher',
+          subtitle: 'ESP32-Firmware-Flash-Tool',
           status: 'Open Source',
           category: 'Produkte',
-          desc: 'Eine JavaFX-Desktop-App zum Flashen von Firmware auf Espressif-Chips ohne Kommandozeile.',
+          desc: 'Open-Source-JavaFX-Desktop-App zum Flashen von Firmware auf ESP32- und ESP8266-Chips ohne Kommandozeile.',
           bullets: [
             'JavaFX-GUI als Aufsatz auf das offizielle esptool',
             'Ein-Klick-Flashen von ESP32/ESP8266 mit automatischer Port-Erkennung',
@@ -670,7 +640,7 @@ export const translations = {
         },
         {
           name: 'Gestenerkennung',
-          subtitle: 'Computer Vision',
+          subtitle: 'Computer Vision und Machine Learning',
           period: 'Jan 2023',
           status: 'Forschung',
           category: 'Bachelorprojekt',
@@ -686,12 +656,12 @@ export const translations = {
         },
         {
           name: 'Smart Parking System',
-          subtitle: 'IoT & Embedded',
+          subtitle: 'IoT- und Embedded-System',
           period: 'Jun 2022',
           status: 'Schulprojekt',
           category: 'Schulprojekte',
           image: '/img/projects/smart-parking.avif',
-          desc: 'Erkennt freie Parkplätze und zeigt die Verfügbarkeit live an, bevor Fahrer einfahren.',
+          desc: 'Raspberry-Pi-IoT-System, das freie Parkplätze erkennt und die Verfügbarkeit per MQTT live anzeigt, bevor Fahrer einfahren.',
           bullets: [
             'Echtzeit-Platzerkennung mit IR-Annäherungssensoren',
             'Live-Verfügbarkeit per MQTT an ein mobiles Dashboard',
@@ -707,7 +677,7 @@ export const translations = {
           status: 'Schulprojekt',
           category: 'Schulprojekte',
           image: '/img/projects/wearable.avif',
-          desc: 'Ein handgeführtes Gerät, das sehbehinderten Menschen hilft, Hindernisse zu erkennen und ihren Standort zu teilen.',
+          desc: 'Arduino-basiertes Handgerät, das sehbehinderten Menschen hilft, Hindernisse zu erkennen und ihren GPS-Standort zu teilen.',
           bullets: [
             'Ultraschall-Hinderniserkennung mit frequenzvariablen Audiosignalen',
             'Notfall-Standortübermittlung per SMS über GSM',
@@ -723,15 +693,15 @@ export const translations = {
       eduTitle: 'EDUCATION.LOG',
       timeline: [
         {
-          period: 'Feb 2024 – Heute',
+          period: 'Feb 2024 – Okt 2026',
           company: 'Nineti GmbH (Startup)',
-          role: 'Werkstudent · Ehemaliger Praktikant',
+          role: 'Founding Engineer (Werkstudent)',
           location: 'Stuttgart, Deutschland',
           bullets: [
-            'Gründungsingenieur: Entwicklung der Stromleser-IoT-Geräte, mobilen App und AWS-Backend-Infrastruktur.',
-            'AWS Cloud: Skalierbare Infrastruktur für 10.000+ IoT-Geräte via EC2, Lambda, DynamoDB, IoT Core — 99,9% Verfügbarkeit.',
-            'Hardware-Design: Entwurf und Test von 20+ elektronischen Schaltkreisen mit KiCad (PCB-Design, Bauteilauswahl).',
-            'Firmware-Optimierung: 25% Reduzierung der Antwortzeit und verbesserte Energieeffizienz für batteriebetriebene Geräte.'
+            'Founding Engineer: Leitung der Entwicklung von Stromleser-IoT-Geräten, mobiler App und AWS-Backend-Infrastruktur. Einstieg als Praktikant im Feb 2024.',
+            'AWS Cloud: skalierbare Infrastruktur für 10.000+ IoT-Geräte auf EC2, Lambda, DynamoDB und AWS IoT Core mit 99,9% Verfügbarkeit.',
+            'Hardware-Design: 20+ elektronische Schaltungen in KiCad entworfen und getestet, vom PCB-Layout bis zur Bauteilauswahl.',
+            'Firmware-Optimierung: Antwortzeit um 25% reduziert und Energieeffizienz batteriebetriebener ESP32-Geräte verbessert.'
           ],
           tags: ['AWS', 'IoT Core', 'DynamoDB', 'Lambda', 'KiCad', 'Firmware', 'ESP32']
         },
@@ -741,7 +711,7 @@ export const translations = {
           role: 'Full Stack Developer Praktikant',
           location: 'Pune, Indien',
           bullets: [
-            'Entwicklung responsiver Webanwendungen mit HTML5, CSS3, JavaScript — browserübergreifend & Mobile-first.',
+            'Entwicklung responsiver Mobile-first-Webanwendungen mit HTML5, CSS3 und JavaScript.',
             'Implementierung von Datenbanklösungen mit SQL und ORM-Frameworks, Optimierung der Query-Performance.',
             'Zusammenarbeit via Git und agile Methoden, Qualitätssicherung durch Peer-Reviews und CI.'
           ],
@@ -762,7 +732,7 @@ export const translations = {
       ],
       education: [
         {
-          period: 'Okt 2023 – Heute',
+          period: 'Okt 2023 – 2026',
           institution: 'Universität Stuttgart',
           degree: 'MSc. Infotech',
           detail: 'Schwerpunkt: Computer Hardware/Software Engineering',
@@ -801,9 +771,9 @@ export const translations = {
       },
       education: [
         {
-          period: 'Okt 2023 – Heute',
+          period: 'Okt 2023 – 2026',
           title: 'Universität Stuttgart',
-          subtitle: 'MSc. Infotech — Computer Hardware/Software Engineering',
+          subtitle: 'MSc. Infotech: Computer Hardware/Software Engineering',
           location: 'Stuttgart, Deutschland'
         },
         {
@@ -821,13 +791,13 @@ export const translations = {
       ],
       experience: [
         {
-          period: 'Feb 2024 – Heute',
+          period: 'Feb 2024 – Okt 2026',
           title: 'Nineti GmbH (Startup)',
-          subtitle: 'Werkstudent · Ehemaliger Praktikant',
+          subtitle: 'Founding Engineer (Werkstudent)',
           location: 'Stuttgart, Deutschland',
           bullets: [
             'Gründungsingenieur: Stromleser-IoT-Geräte, mobile App und AWS-Backend-Infrastruktur.',
-            'AWS Cloud: 10.000+ IoT-Geräte via EC2, Lambda, DynamoDB, IoT Core — 99,9% Verfügbarkeit.',
+            'AWS Cloud: 10.000+ IoT-Geräte via EC2, Lambda, DynamoDB, IoT Core, 99,9% Verfügbarkeit.',
             'Hardware-Design: 20+ elektronische Schaltkreise mit KiCad entworfen und getestet.',
             'Firmware-Optimierung: 25% Reduzierung der Antwortzeit für batteriebetriebene Geräte.'
           ],
@@ -839,7 +809,7 @@ export const translations = {
           subtitle: 'Full Stack Developer Praktikant',
           location: 'Pune, Indien',
           bullets: [
-            'Responsive Webanwendungen mit HTML5, CSS3, JavaScript — Mobile-first.',
+            'Responsive Webanwendungen mit HTML5, CSS3, JavaScript, Mobile-first.',
             'SQL/ORM-Datenbanklösungen mit Optimierung der Query-Performance implementiert.',
             'Zusammenarbeit via Git und Agile; Qualitätssicherung durch Peer-Reviews und CI.'
           ],
@@ -849,22 +819,22 @@ export const translations = {
       projects: [
         {
           period: 'Jun 2025 – Heute',
-          title: 'APIMyResume — Maßgeschneiderte Lebenslauf-API',
+          title: 'APIMyResume: Maßgeschneiderte Lebenslauf-API',
           subtitle: 'Bun · Hono · Typst · SQLite',
           bullets: [
             'Selbstgehostete REST-API: einen Master-Lebenslauf pflegen, unbegrenzt viele zielgerichtete PDFs pro Job rendern.',
             'Native Typst-Render-Pipeline; ~400 Zeilen TypeScript, ein Docker-Image, SQLite-Speicher.',
-            'KI-Agent-Integration via GET /content + PATCH /bases — Bullets umschreiben, Keywords injizieren, neu rendern.',
+            'KI-Agent-Integration via GET /content + PATCH /bases, Bullets umschreiben, Keywords injizieren, neu rendern.',
             'Integriertes Dashboard zum Verwalten von Lebensläufen, PDF-Vorschau und API-Keys.'
           ],
           tags: ['Bun', 'Hono', 'TypeScript', 'Typst', 'SQLite', 'Docker', 'REST API']
         },
         {
           period: 'Jan 2025 – Heute',
-          title: 'SwapMails — AWS Serverlose E-Mail-Plattform',
+          title: 'SwapMails: AWS Serverlose E-Mail-Plattform',
           subtitle: 'Full-Stack Web App & Chrome-Erweiterung',
           bullets: [
-            'Serverlose Architektur: Lambda, SES, DynamoDB, CDK v2 — 1.000+ Nutzer, 99,9% Verfügbarkeit, 95% Kostenreduktion.',
+            'Serverlose Architektur: Lambda, SES, DynamoDB, CDK v2, 1.000+ Nutzer, 99,9% Verfügbarkeit, 95% Kostenreduktion.',
             'Chrome-Erweiterung mit 500+ aktiven Nutzern; React.js Frontend über CloudFront CDN.',
             'RESTful API Gateway mit 10.000+ Anfragen/Tag; DSGVO-konform mit AES-256-Verschlüsselung.'
           ],
@@ -872,7 +842,7 @@ export const translations = {
         },
         {
           period: 'Jan 2023',
-          title: 'Gestenerkennung — Time-of-Flight Kamera',
+          title: 'Gestenerkennung: Time-of-Flight Kamera',
           subtitle: 'Python, OpenCV, Computer Vision',
           bullets: [
             '95% Genauigkeit bei Echtzeit-Gestenerkennung; 20% Reduzierung der Fehlerkennungen durch ML-Filtering.'
@@ -922,7 +892,7 @@ export const translations = {
         ['Hindi', 'Muttersprache']
       ],
       extracurricular:
-        'GPHReviews (2017–2023) — Tech-Content-Creator mit 42.000+ YouTube-Abonnenten; Partnerschaften mit iOS-Entwicklern und Technologieunternehmen.',
+        'GPHReviews (2017–2023), Tech-Content-Creator mit 42.000+ YouTube-Abonnenten; Partnerschaften mit iOS-Entwicklern und Technologieunternehmen.',
       gphReviews: 'GPHReviews'
     },
     footer: {

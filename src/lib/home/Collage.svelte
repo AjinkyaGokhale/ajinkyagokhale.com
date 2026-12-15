@@ -6,27 +6,27 @@
   const photos = [
     {
       src: '/img/collage/collage3.jpg',
-      alt: 'University — linear algebra lecture, Stuttgart',
+      alt: 'Linear algebra lecture at the University of Stuttgart',
       cls: 'z-10 -rotate-6 sm:translate-y-6'
     },
     {
       src: '/img/collage/collage2.jpg',
-      alt: 'Sponsored dev kit from Hackster.io — Cypress PSoC 4100S',
+      alt: 'Cypress PSoC 4100S dev kit sponsored by Hackster.io',
       cls: 'z-20 rotate-3 sm:-translate-y-2'
     },
     {
       src: '/img/collage/collage1.jpg',
-      alt: 'Graduating — Diploma, Government Polytechnic Amravati',
+      alt: 'Diploma graduation at Government Polytechnic Amravati',
       cls: 'z-30 -rotate-2 sm:translate-y-4'
     },
     {
       src: '/img/collage/collage4.jpg',
-      alt: 'Travel — winter in the Alps',
+      alt: 'Winter travel in the Alps',
       cls: 'z-20 rotate-5 sm:-translate-y-3'
     },
     {
       src: '/img/collage/collage6.jpg',
-      alt: 'Prost — biergarten in Stuttgart',
+      alt: 'Prost at a biergarten in Stuttgart',
       cls: 'z-10 -rotate-4 sm:translate-y-5'
     },
     {
