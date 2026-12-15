@@ -27,7 +27,7 @@
     pointer-events: none;
     background-image: var(--grain);
     opacity: 0.025;
-    mix-blend-mode: multiply;
+    transform: translateZ(0);
   }
 
   h1,

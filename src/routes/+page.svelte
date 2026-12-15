@@ -27,7 +27,11 @@
         .filter((b) => !/training badge/i.test(b.name))
         .map((b) => ({ '@type': 'EducationalOccupationalCredential', name: b.name, url: b.url }))
     ],
-    sameAs: ['https://github.com/AjinkyaGokhale', 'https://www.linkedin.com/in/gokhaleajinkya/'],
+    sameAs: [
+      'https://github.com/AjinkyaGokhale',
+      'https://www.linkedin.com/in/gokhaleajinkya/',
+      'https://www.xing.com/profile/AjinkyaPrashant_Gokhale'
+    ],
     address: { '@type': 'PostalAddress', addressLocality: 'Stuttgart', addressCountry: 'DE' },
     knowsAbout: [
       'Cloud Engineering',
